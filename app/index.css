@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('./assets/Login.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.conteudo, 
+.dados {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(30px);
+    box-shadow: 0 0 10px rgba(255, 255, 255, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 50px 80px;
+}
+
+.login-list {
+    background: transparent;
+    backdrop-filter: blur(35px);
+    box-shadow: 0 0 15px rgba(255, 255, 255, .2);
+    border-radius: 15px;
+}
+
+.login-list p {
+    text-shadow: 0px 0px 8px rgba(77, 166, 255, .8);
+}
+
+.title {
+    color: white;
+    text-shadow: 0px 0px 8px rgba(77, 166, 255, .8);
+}
+
